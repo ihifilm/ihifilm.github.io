@@ -1,0 +1,402 @@
+media:
+  input: images
+  output: /images
+  extensions:
+  - webp
+  - jpg
+  - jpeg
+  - png
+  - avif
+  maxsize: 10MB
+  rename: safe
+content:
+- name: home
+  label: Home
+  type: file
+  path: _data/home.json
+  fields:
+  - name: name
+    label: Name
+    type: string
+    required: true
+  - name: roles
+    label: Professional titles
+    type: string
+    required: true
+  - name: portrait
+    label: Portrait
+    type: object
+    fields:
+    - name: image
+      label: Image
+      type: image
+      required: true
+    - name: alt
+      label: Description for screen readers
+      type: string
+- name: biography
+  label: Biography
+  type: file
+  path: _data/biography.json
+  fields:
+  - name: roles
+    label: Professional titles
+    type: string
+  - name: portrait
+    label: Portrait
+    type: object
+    fields:
+    - name: image
+      label: Image
+      type: image
+      required: true
+    - name: alt
+      label: Description for screen readers
+      type: string
+  - name: body
+    label: Biography text
+    type: rich-text
+    options:
+      format: html
+      media: false
+  - name: born
+    label: Born
+    type: string
+  - name: based_in
+    label: Based in
+    type: string
+- name: filmography
+  label: Filmography
+  type: file
+  path: _data/filmography.json
+  fields:
+  - name: hero
+    label: Opening photograph
+    type: object
+    fields:
+    - name: image
+      label: Image
+      type: image
+      required: true
+    - name: alt
+      label: Description for screen readers
+      type: string
+    - name: caption
+      label: Caption
+      type: string
+  - name: retrospective
+    label: Retrospective video
+    type: object
+    fields:
+    - name: title
+      label: Heading
+      type: string
+    - name: description
+      label: Description
+      type: text
+    - name: url
+      label: Video URL
+      type: string
+      pattern:
+        regex: ^(https?://[^\s]+)?$
+        message: Enter a complete http:// or https:// address.
+  - name: short_films
+    label: Short fiction films
+    type: object
+    fields:
+    - name: title
+      label: Film title
+      type: string
+      required: true
+    - name: year
+      label: Year
+      type: string
+    - name: role
+      label: Role
+      type: string
+    - name: url
+      label: Video or website link (optional)
+      type: string
+      pattern:
+        regex: ^(https?://[^\s]+)?$
+        message: Enter a complete http:// or https:// address.
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{index}. {title}'
+  - name: feature_tv
+    label: Feature film and television series
+    type: object
+    fields:
+    - name: title
+      label: Film title
+      type: string
+      required: true
+    - name: year
+      label: Year
+      type: string
+    - name: format
+      label: Format
+      type: string
+    - name: role
+      label: Role
+      type: string
+    - name: url
+      label: Video or website link (optional)
+      type: string
+      pattern:
+        regex: ^(https?://[^\s]+)?$
+        message: Enter a complete http:// or https:// address.
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{index}. {title}'
+  - name: documentaries
+    label: Documentary films and series
+    type: object
+    fields:
+    - name: title
+      label: Film title
+      type: string
+      required: true
+    - name: year
+      label: Year
+      type: string
+    - name: role
+      label: Role
+      type: string
+    - name: url
+      label: Video or website link (optional)
+      type: string
+      pattern:
+        regex: ^(https?://[^\s]+)?$
+        message: Enter a complete http:// or https:// address.
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{index}. {title}'
+  - name: collaborations
+    label: Selected collaborations
+    type: object
+    fields:
+    - name: title
+      label: Film title
+      type: string
+      required: true
+    - name: role
+      label: Role
+      type: string
+    - name: directed_by
+      label: Directed by
+      type: string
+    - name: country
+      label: Country
+      type: string
+    - name: url
+      label: Video or website link (optional)
+      type: string
+      pattern:
+        regex: ^(https?://[^\s]+)?$
+        message: Enter a complete http:// or https:// address.
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{index}. {title}'
+  - name: actor
+    label: Actor photograph
+    type: object
+    fields:
+    - name: image
+      label: Image
+      type: image
+      required: true
+    - name: alt
+      label: Description for screen readers
+      type: string
+    - name: caption
+      label: Caption
+      type: string
+- name: awards
+  label: Awards & Festivals
+  type: file
+  path: _data/awards.json
+  fields:
+  - name: hero
+    label: Opening photograph
+    type: object
+    fields:
+    - name: image
+      label: Image
+      type: image
+      required: true
+    - name: alt
+      label: Description for screen readers
+      type: string
+    - name: caption
+      label: Caption
+      type: string
+  - name: entries
+    label: Awards and selections
+    type: object
+    fields:
+    - name: title
+      label: Title
+      type: string
+      required: true
+    - name: description
+      label: Details
+      type: text
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{index}. {title}'
+  - name: poster
+    label: Film poster
+    type: object
+    fields:
+    - name: image
+      label: Image
+      type: image
+      required: true
+    - name: alt
+      label: Description for screen readers
+      type: string
+    - name: caption
+      label: Caption
+      type: string
+- name: activities
+  label: Other Activities
+  type: file
+  path: _data/activities.json
+  fields:
+  - name: jury_intro
+    label: Jury introduction
+    type: text
+  - name: jury_entries
+    label: Jury participation
+    type: object
+    fields:
+    - name: title
+      label: Event
+      type: string
+      required: true
+    - name: subtitle
+      label: Full event name (optional)
+      type: string
+    - name: description
+      label: Role and date
+      type: text
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{index}. {title}'
+  - name: jury_photos
+    label: Jury photographs
+    type: object
+    fields:
+    - name: image
+      label: Image
+      type: image
+      required: true
+    - name: alt
+      label: Description for screen readers
+      type: string
+    - name: caption
+      label: Caption
+      type: string
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{index}. {alt}'
+  - name: masterclass_intro
+    label: Workshops and masterclasses introduction
+    type: text
+  - name: masterclass_photos
+    label: Workshops and masterclasses photographs
+    type: object
+    fields:
+    - name: image
+      label: Image
+      type: image
+      required: true
+    - name: alt
+      label: Description for screen readers
+      type: string
+    - name: caption
+      label: Caption
+      type: string
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{index}. {alt}'
+- name: photography
+  label: Photography
+  type: file
+  path: _data/photography.json
+  fields:
+  - name: copyright
+    label: Copyright notice
+    type: string
+  - name: usage
+    label: Usage and credit notice
+    type: text
+  - name: intro
+    label: Introduction
+    type: text
+  - name: photos
+    label: Photographs — drag to reorder
+    type: object
+    fields:
+    - name: image
+      label: Image
+      type: image
+      required: true
+    - name: alt
+      label: Description for screen readers
+      type: string
+    - name: full_image
+      label: Optional larger image for full-screen viewer
+      type: image
+    - name: scale
+      label: Initial image scale
+      type: number
+      hidden: true
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{index}. {alt}'
+  - name: closing
+    label: Closing note
+    type: string
+- name: archive
+  label: Archive
+  type: file
+  path: _data/archive.json
+  fields:
+  - name: photos
+    label: Archive photographs — drag to reorder
+    type: object
+    fields:
+    - name: image
+      label: Image
+      type: image
+      required: true
+    - name: alt
+      label: Description for screen readers
+      type: string
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{index}. {alt}'
+- name: contact
+  label: Contact
+  type: file
+  path: _data/contact.json
+  fields:
+  - name: email
+    label: Email address
+    type: string
+    required: true
+  - name: instagram
+    label: Instagram username
+    type: string

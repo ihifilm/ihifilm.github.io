@@ -1,0 +1,38 @@
+{
+  "hero": {
+    "image": "/images/9dac62479016fb9b.webp",
+    "alt": "Festival recognition, archival photograph",
+    "caption": "Festival recognition / archival photograph"
+  },
+  "entries": [
+    {
+      "title": "On Her Behalf",
+      "description": "Best Film, Best Actor and Best Editing awards across festivals including Stockholm, Canada Shorts, Nashville, Moscow Short Film, Golden Line and Asha."
+    },
+    {
+      "title": "Nominations & Selections",
+      "description": "Best Director — London Independent Directors; Best Producer — Golden Short, Italy; Best Film — Middle East Women’s Film Festival, Dubai. Official selections include Philadelphia, Melbourne, Rome, Mumbai, Kalaburagi, Pune, Kerala and Hamchal."
+    },
+    {
+      "title": "Once Again, the Narcissus Blooms",
+      "description": "Best Feature Film — Isfahan International Film Festival for Children and Youth; screenings in Hyderabad and Calgary."
+    },
+    {
+      "title": "Two Mihrabs",
+      "description": "Diploma of Honor for Best Documentary — 6th Cinema Verité."
+    },
+    {
+      "title": "Dandelion Moment",
+      "description": "Official Selection — 9th Sacred Defense Film Festival."
+    },
+    {
+      "title": "Cherikeh Hooram",
+      "description": "Best Film Trailer nomination — 5th House of Cinema Awards."
+    }
+  ],
+  "poster": {
+    "image": "/images/a207e34542010294.webp",
+    "alt": "On Her Behalf film poster",
+    "caption": "On Her Behalf"
+  }
+}

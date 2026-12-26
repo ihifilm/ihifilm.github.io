@@ -1,0 +1,5 @@
+title: Iraj Habashi
+exclude:
+  - .pages.yml
+  - pages.yml
+  - README.md

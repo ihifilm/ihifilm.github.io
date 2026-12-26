@@ -1,0 +1,35 @@
+{
+  "jury_intro": "Selected jury participation in national and international film events.",
+  "jury_entries": [
+    {
+      "title": "GIFF Moscow",
+      "subtitle": "",
+      "description": "Jury Member | 2025"
+    },
+    {
+      "title": "ACYCI",
+      "subtitle": "Isfahan International Film Festival for Children and Youth",
+      "description": "Jury Member | 2003"
+    }
+  ],
+  "jury_photos": [
+    {
+      "image": "/images/a17abceddaee0696.webp",
+      "alt": "Festival jury panel",
+      "caption": "Jury participation"
+    }
+  ],
+  "masterclass_intro": "Specialized filmmaking workshops for students in Iran and abroad.",
+  "masterclass_photos": [
+    {
+      "image": "/images/34cc9e4c6c0177eb.webp",
+      "alt": "Film education workshop in an auditorium",
+      "caption": "Film education / Masterclass"
+    },
+    {
+      "image": "/images/5e156fbdcc1e47e6.webp",
+      "alt": "Film analysis workshop",
+      "caption": "Film education / Masterclass"
+    }
+  ]
+}

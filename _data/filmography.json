@@ -1,0 +1,165 @@
+{
+  "hero": {
+    "image": "/images/2d2e483b033a7a18.webp",
+    "alt": "Archival production photograph",
+    "caption": "Archival production photograph"
+  },
+  "retrospective": {
+    "title": "Selected Works — Retrospective Video (2013)",
+    "description": "A short overview of Habashi’s works through 2013, produced for a special screening of his films in Georgia in 2013.",
+    "url": "https://www.aparat.com/v/sjw0srg"
+  },
+  "actor": {
+    "image": "/images/7f6aede98cd4ae4f.webp",
+    "alt": "Iraj Habashi as an actor",
+    "caption": "Iraj Habashi as an Actor"
+  },
+  "short_films": [
+    {
+      "title": "Green Autumn",
+      "year": "1989",
+      "role": "Screenwriter, Director, Editor",
+      "url": ""
+    },
+    {
+      "title": "Misunderstanding",
+      "year": "1992",
+      "role": "Screenwriter, Director, Editor",
+      "url": ""
+    },
+    {
+      "title": "On Her Behalf",
+      "year": "2023",
+      "role": "Screenwriter, Director, Editor",
+      "url": "https://www.aparat.com/v/zfitl8l"
+    },
+    {
+      "title": "It Doesn’t Rain Every Night",
+      "year": "2024",
+      "role": "Screenwriter, Editor, Directing Consultant",
+      "url": ""
+    },
+    {
+      "title": "Lost Song",
+      "year": "2026",
+      "role": "Screenwriting, Film Editing, Director Consultant",
+      "url": ""
+    }
+  ],
+  "feature_tv": [
+    {
+      "title": "Dandelion Moment",
+      "year": "2000",
+      "format": "Television Series",
+      "role": "Director, Editor",
+      "url": ""
+    },
+    {
+      "title": "Once Again, the Narcissus Blooms",
+      "year": "2005",
+      "format": "Feature Film",
+      "role": "Screenwriter, Director, Editor",
+      "url": ""
+    },
+    {
+      "title": "The Winners",
+      "year": "2009",
+      "format": "Feature Film",
+      "role": "Screenwriter (Adaptation), Director",
+      "url": ""
+    },
+    {
+      "title": "Like a Cypress",
+      "year": "2010",
+      "format": "Television Series",
+      "role": "Director (First 10 Episodes)",
+      "url": ""
+    }
+  ],
+  "documentaries": [
+    {
+      "title": "The Shirzads of Gilan’s Rooftop",
+      "year": "2007",
+      "role": "Writer, Director, Editor",
+      "url": ""
+    },
+    {
+      "title": "The Splendour of a Dream",
+      "year": "2009",
+      "role": "Writer, Director",
+      "url": ""
+    },
+    {
+      "title": "Kartuli Means Georgian",
+      "year": "2010",
+      "role": "Writer, Narrator, Director, Editor",
+      "url": ""
+    },
+    {
+      "title": "The Other Side of the Coin Holds a Secret",
+      "year": "2010",
+      "role": "Writer, Narrator, Director, Editor",
+      "url": ""
+    },
+    {
+      "title": "On the Road to Khur",
+      "year": "2011",
+      "role": "Writer, Director, Editor",
+      "url": ""
+    },
+    {
+      "title": "Journey to the 41st Parallel",
+      "year": "2011",
+      "role": "Writer, Actor, Director, Editor",
+      "url": ""
+    },
+    {
+      "title": "Two Mihrabs",
+      "year": "2011",
+      "role": "Writer, Actor, Director, Editor",
+      "url": ""
+    },
+    {
+      "title": "In the Shade of the Sun",
+      "year": "2013",
+      "role": "Writer, Director, Editor",
+      "url": ""
+    },
+    {
+      "title": "Daughters of the Plain",
+      "year": "2013",
+      "role": "Writer, Director, Editor",
+      "url": ""
+    }
+  ],
+  "collaborations": [
+    {
+      "title": "I’m Taraneh, 15",
+      "role": "First Assistant Director",
+      "directed_by": "Rasul Sadr Ameli",
+      "country": "Iran",
+      "url": ""
+    },
+    {
+      "title": "Winter Piece",
+      "role": "Assistant Director · Production Manager",
+      "directed_by": "Farhad Mehranfar",
+      "country": "Iran",
+      "url": ""
+    },
+    {
+      "title": "Bab’Aziz",
+      "role": "First Assistant Director",
+      "directed_by": "Nacer Khemir",
+      "country": "Iran · France · Germany",
+      "url": ""
+    },
+    {
+      "title": "Two Masters",
+      "role": "Lead Actor",
+      "directed_by": "Vahid Nikkhah Azad",
+      "country": "Iran",
+      "url": ""
+    }
+  ]
+}
